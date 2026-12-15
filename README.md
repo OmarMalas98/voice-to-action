@@ -189,3 +189,8 @@ imported Q4_K_M model. If speech assets are missing, stage them separately and
 restart only the gateway. If no GPU profile passes, check free VRAM, ensure the
 base checkpoint is available, and review the candidate diagnostics in the
 gateway logs.
+
+## License
+
+The application source is available under the [MIT License](LICENSE).
+Third-party dependencies, models, and voice assets follow their respective licenses.
