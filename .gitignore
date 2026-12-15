@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+excel/*
+!excel/.gitkeep
+assets/*
+!assets/README.md

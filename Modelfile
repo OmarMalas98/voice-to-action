@@ -1,0 +1,2 @@
+FROM /import/assets/jais.gguf
+PARAMETER num_ctx 2048

@@ -1,0 +1,4 @@
+silma-tts==1.0.5
+transformers==4.57.3
+torchcodec==0.7.0
+numpy==1.26.4

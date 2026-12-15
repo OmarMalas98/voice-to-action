@@ -1,0 +1,26 @@
+[
+  {
+    "name": "demo",
+    "transport": "stdio",
+    "command": "{python}",
+    "args": ["-m", "mcp_servers.demo_business_server"],
+    "tools": {
+      "search_records": {"read_only": true},
+      "get_account_summary": {"read_only": true},
+      "create_entry": {"idempotency_field": "idempotency_key"}
+    }
+  },
+  {
+    "name": "excel",
+    "transport": "stdio",
+    "command": "{python}",
+    "args": ["-m", "mcp_servers.excel_server"],
+    "tools": {
+      "list_workbooks": {"read_only": true},
+      "list_sheets": {"read_only": true},
+      "read_rows": {"read_only": true},
+      "search_rows": {"read_only": true},
+      "preview_workbook": {"read_only": true}
+    }
+  }
+]

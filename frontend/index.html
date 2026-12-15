@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111923">
+  <title>صوت · المساعد السوري</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/client.js" type="module"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-row">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <div><strong>صوت</strong><span>المساعد السوري</span></div>
+      </div>
+      <span class="local"><i></i> يعمل محلّياً</span>
+    </div>
+  </header>
+
+  <main class="shell layout">
+    <section class="voice panel" aria-labelledby="voice-title" data-state="idle">
+      <div class="voice-heading">
+        <h1 id="voice-title">المحادثة</h1>
+        <span id="status" class="status" role="status">جارٍ التحقّق</span>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="ring ring-outer"></div><div class="ring ring-inner"></div>
+        <div class="orb"><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+      <p id="hint" class="hint" role="status">عم نجهّز الاتصال المحلّي.</p>
+      <div class="controls">
+        <button type="button" id="start" disabled>شغّل الميكروفون</button>
+        <button type="button" id="stop" disabled>إنهاء المحادثة</button>
+      </div>
+      <form id="composer" class="composer" aria-label="رسالة مكتوبة">
+        <label for="message">رسالتك</label>
+        <div class="composer-row">
+          <textarea id="message" dir="auto" rows="2" maxlength="1000" placeholder="اكتب رسالتك هون…"></textarea>
+          <button type="submit" id="send" disabled>إرسال</button>
+        </div>
+      </form>
+      <div class="voice-footer">
+        <span id="voice-name">الصوت المحلّي</span>
+        <label>ترميز الصوت <select id="codec"><option value="pcm_s16le">PCM</option><option value="opus" disabled>Opus</option></select></label>
+      </div>
+      <details id="diagnostic" hidden><summary>تفاصيل الاتصال</summary><p id="detail" dir="ltr"></p></details>
+    </section>
+    <div class="activity">
+      <section class="panel transcript" aria-labelledby="transcript-title">
+        <h2 id="transcript-title">نص المحادثة</h2>
+        <p id="transcript-empty" class="empty">رسائلك والردود بتظهر هون.</p>
+        <div class="scroll" id="transcript" role="log" aria-live="polite"></div>
+      </section>
+      <section class="panel tools" aria-labelledby="tools-title">
+        <h2 id="tools-title">سجل الإجراءات</h2>
+        <p id="tools-empty" class="empty">الإجراءات ونتائجها بتظهر هون.</p>
+        <div class="scroll" id="tools" role="log" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
